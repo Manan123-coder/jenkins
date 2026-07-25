@@ -5,7 +5,8 @@ pipeline {
         stage('Checkout') {
             steps {
                 checkout scm
-                git 'https://github.com/Manan123-coder/jenkins.git'
+                git branch :'main',
+                url :'https://github.com/Manan123-coder/jenkins.git'
             }
         }
 
